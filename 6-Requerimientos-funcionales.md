@@ -3,37 +3,37 @@
 Módulo de Usuarios
 
 RF-01: Listar usuarios
-Condición: El administrador ingresa a la sección de usuarios.
-Sujeto: El módulo de usuarios.
-Verbo normativo: debe
-Acción: Mostrar la lista de usuarios registrados.
-Objeto: de la base de datos de usuarios.
-Criterio: Se despliega una lista con el correo (email), rol y fecha de registro (created_at) de cada usuario.
+* Condición: El administrador ingresa a la sección de usuarios.
+* Sujeto: El módulo de usuarios.
+* Verbo normativo: debe
+* Acción: Mostrar la lista de usuarios registrados.
+* Objeto: de la base de datos de usuarios.
+* Criterio: Se despliega una lista con el correo (email), rol y fecha de registro (created_at) de cada usuario.
 
 RF-02: Agregar usuarios
-Condición: El administrador llena el formulario de registro y presiona el botón "Agregar usuario".
-Sujeto: El módulo de usuarios.
-Verbo normativo: debe
-Acción: Registrar el nuevo usuario.
-Objeto: en la base de datos de usuarios.
-Criterio: El correo y la contraseña son obligatorios, el correo no puede estar repetido y el rol es "admin" por defecto.
+* Condición: El administrador llena el formulario de registro y presiona el botón "Agregar usuario".
+* Sujeto: El módulo de usuarios.
+* Verbo normativo: debe
+* Acción: Registrar el nuevo usuario.
+* Objeto: en la base de datos de usuarios.
+* Criterio: El correo y la contraseña son obligatorios, el correo no puede estar repetido y el rol es "admin" por defecto.
 
 RF-03: Actualizar usuarios
-Condición: El administrador modifica los datos de un usuario y presiona el botón "Guardar cambios".
-Sujeto: El módulo de usuarios.
-Verbo normativo: debe
-Acción: Actualizar la información del usuario.
-Objeto: en la base de datos de usuarios.
-Criterio: El correo sigue siendo obligatorio y único, y se confirma que el cambio quedó guardado.
+* Condición: El administrador modifica los datos de un usuario y presiona el botón "Guardar cambios".
+* Sujeto: El módulo de usuarios.
+* Verbo normativo: debe
+* Acción: Actualizar la información del usuario.
+* Objeto: en la base de datos de usuarios.
+* Criterio: El correo sigue siendo obligatorio y único, y se confirma que el cambio quedó guardado.
 
 RF-04: Borrar usuarios
-Condición: El administrador selecciona un usuario y presiona el botón "Eliminar".
-Sujeto: El módulo de usuarios.
-Verbo normativo: debe
-Acción: Eliminar el registro del usuario.
-Objeto: de la base de datos de usuarios.
-Criterio: Se solicita una confirmación antes de eliminar y el usuario deja de aparecer en la lista.
-Módulo de Productos (Catálogo)
+* Condición: El administrador selecciona un usuario y presiona el botón "Eliminar".
+* Sujeto: El módulo de usuarios.
+* Verbo normativo: debe
+* Acción: Eliminar el registro del usuario.
+* Objeto: de la base de datos de usuarios.
+* Criterio: Se solicita una confirmación antes de eliminar y el usuario deja de aparecer en la lista.
+* Módulo de Productos (Catálogo)
 
 RF-05: Listar productos
 * Condición: El usuario ingresa a la sección de catálogo.
